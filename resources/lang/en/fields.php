@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'id' => 'ID',
+    'domain' => 'Domain',
+    'name' => 'Name',
+    'street' => 'Street',
+    'house_number' => 'House number',
+    'address_line_2' => 'Address line 2',
+    'po_box' => 'PO box',
+    'postal_code' => 'Postal code',
+    'city' => 'City',
+    'state' => 'State',
+    'note' => 'Note',
+    'locale' => 'Locale',
+    'title' => 'Title',
+    'slug' => 'Slug',
+    'owner' => 'Owner',
+    'owner_id' => 'Owner',
+    'owner_type' => 'Owner type',
+    'country_id' => 'Country',
+    'address_id' => 'Address',
+    'address_usage_type_id' => 'Address usage type',
+    'usage_titles' => 'Address usage',
+    'data' => 'Data',
+    'created_at' => 'Created at',
+    'updated_at' => 'Updated at',
+];

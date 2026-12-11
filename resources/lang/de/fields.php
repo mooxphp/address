@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'id' => 'ID',
+    'domain' => 'Fachfeld',
+    'name' => 'Name',
+    'street' => 'Straße',
+    'house_number' => 'Hausnummer',
+    'address_line_2' => 'Adresszeile 2',
+    'po_box' => 'Postfach',
+    'postal_code' => 'PLZ',
+    'city' => 'Ort',
+    'state' => 'Bundesland',
+    'note' => 'Notiz',
+    'locale' => 'Locale',
+    'title' => 'Titel',
+    'slug' => 'Slug',
+    'owner' => 'Owner',
+    'owner_id' => 'Owner',
+    'owner_type' => 'Owner-Typ',
+    'country_id' => 'Land',
+    'address_id' => 'Adresse',
+    'address_usage_type_id' => 'Adressverwendungstyp',
+    'usage_titles' => 'Adressverwendung',
+    'data' => 'Data',
+    'created_at' => 'Erstellt am',
+    'updated_at' => 'Aktualisiert am',
+];
